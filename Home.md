@@ -14,8 +14,3 @@ A documentation-only study wiki for TEC programming courses. It collects concept
 1. Read [How to use this wiki](00-How-to-Use-This-Wiki.md).
 2. Use [Course coverage](COURSE-COVERAGE.md) to track learning.
 3. Find a project in the [Project index](PROJECT-INDEX.md).
-4. For each topic, explain the concept in your own words, trace a code example, and answer the review questions without notes.
-
-## Project index
-
-| Project | Main learning areas | Documentation |
