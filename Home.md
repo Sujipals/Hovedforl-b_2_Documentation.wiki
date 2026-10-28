@@ -1,6 +1,5 @@
-# Course coverage checklist
+# ### **Course coverage checklist**
 
-Use `[x]` when you can explain and demonstrate a topic without copying notes.
 
 ## Advanced OOP
 - [ ] Classes, objects, constructors, properties, methods
@@ -50,5 +49,3 @@ Use `[x]` when you can explain and demonstrate a topic without copying notes.
 - [ ] Client/server validation and security
 - [ ] Fitness Center File Client walkthrough
 
-## Suggested TEC course inventory
-The course names previously discussed were: “17681 Objektorienteret programmering. Niv. Avanceret”, LINQ, Databaseprogrammering, GUI, and Clientsideprogrammering. The previously mentioned plan counts were 13, 5, 5, 5, and 5 respectively (33 total); verify these against itslearning because course plans may change.
