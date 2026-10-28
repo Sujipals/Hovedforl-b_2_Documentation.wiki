@@ -12,6 +12,7 @@
 - [ ] Async concepts and thread-safety basics
 - [ ] SkoleBibliotek project walkthrough
 - [ ] Heltevagten project walkthrough
+- [ ] README
 
 ## LINQ
 - [ ] Lambda expressions and extension methods
