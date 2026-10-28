@@ -1,4 +1,3 @@
-# Advanced Object-Oriented Programming
 
 This section focuses on modelling responsibilities as classes and collaborating objects.
 
