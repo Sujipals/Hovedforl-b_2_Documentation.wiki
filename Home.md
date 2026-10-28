@@ -1,5 +1,5 @@
 Welcome to the Hovedforl-b_2_Documentation wiki!
-# TEC Programming Wiki
+# TEC Documentation Wiki
 
 A documentation-only study wiki for TEC programming courses. It collects concept notes, project maps, code examples, checklists, and oral-exam prompts. It is a personal learning resource, not an official TEC course specification.
 
