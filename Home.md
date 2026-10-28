@@ -1,50 +1,54 @@
-Welcome to the Hovedforl-b_2_Documentation wiki!
-# Welcome to the Hovedforl-b_2_Documentation wiki!
+# Course coverage checklist
 
-Wikis provide a place in your repository to lay out the roadmap of your project, show the current status, and document software better, together.
+Use `[x]` when you can explain and demonstrate a topic without copying notes.
 
-## Project documentation overview
+## Advanced OOP
+- [ ] Classes, objects, constructors, properties, methods
+- [ ] Encapsulation and access modifiers
+- [ ] Inheritance, polymorphism, abstraction
+- [ ] Interfaces and composition
+- [ ] Collections and generics
+- [ ] Exceptions and custom exceptions
+- [ ] Delegates, lambdas, strategy pattern
+- [ ] Async concepts and thread-safety basics
+- [ ] SkoleBibliotek project walkthrough
+- [ ] Heltevagten project walkthrough
 
-This wiki contains the learning documentation for the SkoleBibliotek and related TEC programming topics.
+## LINQ
+- [ ] Lambda expressions and extension methods
+- [ ] Deferred execution and materialization
+- [ ] Filtering, projection, ordering, grouping, aggregation
+- [ ] Query syntax versus method syntax
+- [ ] Anonymous types and expression trees
+- [ ] LINQ to XML CRUD
+- [ ] EF Core queries and migrations
+- [ ] Nested/schema-flexible data and grouping charts
 
-## Contents
+## Database programming
+- [ ] Tables, keys, relationships, normalization
+- [ ] Constraints and transactions
+- [ ] SQL injection prevention and parameterized queries
+- [ ] Stored procedures and error handling
+- [ ] Indexes and query performance
+- [ ] Application/database layered architecture
+- [ ] Fitness Center database walkthrough
 
-- [Project Overview](Project-Overview)
-- [Classes and Objects](Classes-and-Objects)
-- [Encapsulation and Access Modifiers](Encapsulation-and-Access-Modifiers)
-- [Value and Reference Types](Value-and-Reference-Types)
-- [Collections and Generics](Collections-and-Generics)
-- [Exception Handling](Exception-Handling)
-- [Inheritance and Polymorphism](Inheritance-and-Polymorphism)
-- [Abstract Classes and Interfaces](Abstract-Classes-and-Interfaces)
-- [Delegates, Callbacks and Lambdas](Delegates-Callbacks-and-Lambdas)
-- [Async and Thread Safety](Async-and-Thread-Safety)
-- [.NET and .csproj](Dotnet-and-Csproj)
-- [UML and Software Design](UML-and-Design)
-- [Documentation, Git and Code Review](Documentation-Git-and-Code-Review)
-- [LINQ to Objects](LINQ-to-Objects)
-- [LINQ to XML](LINQ-to-XML)
-- [Entity Framework Core](Entity-Framework-Core)
-- [Database Design and Normalization](Database-Design-and-Normalization)
+## GUI
+- [ ] Components, rendering, state and events
+- [ ] Component parameters and data flow
+- [ ] Lifecycle and asynchronous operations
+- [ ] Forms, validation and user feedback
+- [ ] Usability and evaluation
+- [ ] FitnessCenterBlazor walkthrough
 
-## Recommended reading order
+## Client-side programming
+- [ ] JavaScript basics and functions
+- [ ] DOM and event handling
+- [ ] HTTP, APIs, JSON and asynchronous requests
+- [ ] URL encoding and navigation
+- [ ] Upload/download flow
+- [ ] Client/server validation and security
+- [ ] Fitness Center File Client walkthrough
 
-1. [Project Overview](Project-Overview)
-2. [Classes and Objects](Classes-and-Objects)
-3. [Encapsulation and Access Modifiers](Encapsulation-and-Access-Modifiers)
-4. [Value and Reference Types](Value-and-Reference-Types)
-5. [Collections and Generics](Collections-and-Generics)
-6. [Exception Handling](Exception-Handling)
-7. [Inheritance and Polymorphism](Inheritance-and-Polymorphism)
-8. [Abstract Classes and Interfaces](Abstract-Classes-and-Interfaces)
-9. [Delegates, Callbacks and Lambdas](Delegates-Callbacks-and-Lambdas)
-10. [Async and Thread Safety](Async-and-Thread-Safety)
-11. [.NET and .csproj](Dotnet-and-Csproj)
-12. [LINQ to Objects](LINQ-to-Objects)
-13. [LINQ to XML](LINQ-to-XML)
-14. [Entity Framework Core](Entity-Framework-Core)
-15. [Database Design and Normalization](Database-Design-and-Normalization)
-
-## Important note
-
-Some of these topics are implemented directly in the project code, while others are documented as curriculum examples and learning topics. This distinction is useful for school assignments and oral exams.
+## Suggested TEC course inventory
+The course names previously discussed were: “17681 Objektorienteret programmering. Niv. Avanceret”, LINQ, Databaseprogrammering, GUI, and Clientsideprogrammering. The previously mentioned plan counts were 13, 5, 5, 5, and 5 respectively (33 total); verify these against itslearning because course plans may change.
