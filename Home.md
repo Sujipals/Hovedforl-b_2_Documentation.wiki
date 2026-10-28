@@ -15,3 +15,14 @@ A documentation-only study wiki for TEC programming courses. It collects concept
 2. Use [Course coverage](COURSE-COVERAGE.md) to track learning.
 3. Find a project in the [Project index](PROJECT-INDEX.md).
 4. For each topic, explain the concept in your own words, trace a code example, and answer the review questions without notes.
+
+## Project index
+
+| Project | Main learning areas | Documentation |
+|---|---|---|
+| SkoleBibliotek | Classes, relationships, encapsulation, exceptions, enums | [Open](01-OOP-Advanced/SkoleBibliotek-Project.md) |
+| Heltevagten | Inheritance, interfaces, polymorphism, strategies, generics, lambdas | [Open](01-OOP-Advanced/Heltevagten-Project.md) |
+| Electronics Store / products | LINQ, XML, EF Core, CRUD, grouping, aggregation | [Open](02-LINQ/Electronics-Store-Project.md) |
+| FitnessCenterDatabase | SQL design, normalization, security, layered C# access | [Open](03-Database-Programming/FitnessCenterDatabase-Project.md) |
+| FitnessCenterBlazor | Blazor components, dynamic tables, forms, state | [Open](04-GUI/FitnessCenterBlazor-Project.md) |
+| Fitness Center File Client | JavaScript, upload/download, API endpoints, URL encoding | [Open](05-Client-Side-Programming/FitnessCenter-File-Client.md) |
